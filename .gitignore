@@ -1,0 +1,9 @@
+# NEVER push secrets to the internet
+.env
+
+# Ignore the virtual environment
+.venv/
+__pycache__/
+
+# Ignore Mac system files
+.DS_Store
