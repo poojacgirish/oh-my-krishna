@@ -105,9 +105,9 @@ if st.session_state.page == "landing":
     st.markdown("""
     **The Genesis of the Gita** Over 5,000 years ago on the battlefield of Kurukshetra, a warrior named Arjuna collapsed in a state of profound grief and confusion. He was paralyzed by the weight of his duties, his moral dilemmas, and his anxiety about the future. 
     
-    In that moment of total breakdown, his charioteer—Lord Krishna—spoke. 
+    In that moment of total breakdown, his charioteer Lord Krishna spoke the Divine Song of the *Bhagavad Gita*. 
     
-    The resulting 700 verses of the *Bhagavad Gita* are not just a religious manuscript; they are humanity's oldest and most profound psychological guide. **It is a universal manual for life.** This wisdom transcends all boundaries. It is here for any seeker seeking clarity, regardless of caste, creed, race, gender, orientation, or theology. It addresses the exact same career anxieties, relationship struggles, and existential dread that we face today.
+    The resulting 700 verses of the *Bhagavad Gita* are not just a religious manuscript; they are humanity's oldest and most profound psychological guide. **It is a universal manual for Life.** This wisdom transcends all boundaries. It is here for any seeker seeking clarity, regardless of caste, creed, race, gender, orientation, or theology. It addresses the exact same career anxieties, relationship struggles, and existential dread that we face today.
     
     Step into the verse. Share your modern struggle, and let ancient wisdom guide you.
     """)
