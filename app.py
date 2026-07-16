@@ -100,7 +100,7 @@ if st.session_state.page == "landing":
     st.markdown("### *Into The Gita Verse*")
     
     # Ensure you have 'hero_image.jpg' downloaded in your folder!
-    st.image("hero_image.png", use_container_width=True)
+    st.image("landing_image.png", use_container_width=True)
     
     st.markdown("""
     **The Genesis of the Gita** Over 5,000 years ago on the battlefield of Kurukshetra, a warrior named Arjuna collapsed in a state of profound grief and confusion. He was paralyzed by the weight of his duties, his moral dilemmas, and his anxiety about the future. 
