@@ -10,6 +10,34 @@ from langchain_core.messages import HumanMessage, SystemMessage
 # 1. Page Configuration
 st.set_page_config(page_title="Oh My Krishna!", page_icon="peacock.png", layout="centered")
 
+import streamlit.components.v1 as components
+
+def inject_ga():
+    """Inject Google Analytics quietly into the Streamlit app."""
+    # Fetch the ID securely from secrets
+    ga_id = st.secrets.get("GA_MEASUREMENT_ID", "")
+    
+    if not ga_id:
+        return # Skip if the ID isn't set
+        
+    # The Google Analytics tracking script
+    ga_script = f"""
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id={ga_id}"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){{dataLayer.push(arguments);}}
+      gtag('js', new Date());
+      gtag('config', '{ga_id}');
+    </script>
+    """
+    
+    # Inject the script into the app (height/width 0 makes it invisible)
+    components.html(ga_script, height=0, width=0)
+
+# Call the function to activate tracking
+inject_ga()
+
 # 2. Secure Setup
 load_dotenv()
 
